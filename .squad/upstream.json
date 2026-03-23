@@ -1,0 +1,17 @@
+{
+  "stateRepo": "tamirdresher_microsoft/squad-git-notes-demo",
+  "branch": "squad/state",
+  "syncOnStartup": true,
+  "notesNamespaces": [
+    "refs/notes/squad/decisions",
+    "refs/notes/squad/research",
+    "refs/notes/squad/data",
+    "refs/notes/squad/worf",
+    "refs/notes/squad/seven",
+    "refs/notes/squad/timeline"
+  ],
+  "promotionRules": {
+    "onMerge": "promote notes reachable from main to decisions.md",
+    "onClose": "archive research notes to state-repo/research/ before GC"
+  }
+}
