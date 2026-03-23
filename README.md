@@ -29,7 +29,7 @@ This repo contains **four runnable scenarios** that prove the architecture works
 ## Quick Start
 
 ```powershell
-git clone https://github.com/tamirdresher_microsoft/squad-git-notes-demo
+git clone https://github.com/tamirdresher/squad-git-notes-demo
 cd squad-git-notes-demo
 
 # Run all 4 scenarios (creates temp repos, asserts expected state, cleans up)
@@ -145,7 +145,6 @@ See [`.squad/upstream.json`](.squad/upstream.json) for the configuration format 
 ## Related
 
 - Blog post: [The Invisible Layer (Part 7b)](https://tamirdresher.github.io/blog/2026/03/23/scaling-ai-part7b-git-notes)
-- State repo pattern: [squad-ledger](https://github.com/tamirdresher_microsoft/squad-ledger)
-- Live implementation: [ralph-watch.ps1](https://github.com/tamirdresher_microsoft/tamresearch1/blob/main/ralph-watch.ps1)
-- Worktrees demo: [worktrees-example](https://github.com/tamirdresher_microsoft/worktrees-example)
+- Live implementation: [ralph-watch.ps1](https://github.com/tamirdresher/squad-git-notes-reference/blob/main/scripts/ralph-watch.ps1)
 - Background reading: [git-notes: git's coolest, most unloved feature](https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/)
+
